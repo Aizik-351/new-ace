@@ -1,0 +1,14 @@
+{
+  "name": "ace-quiz-arena",
+  "version": "2.9.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "latest"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}

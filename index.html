@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>ACE Quiz Arena</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0b2d4d">
+  <meta name="application-name" content="ACE Quiz Arena">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ACE Quiz">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css">
+  <link rel="stylesheet" href="style.css?v=4.3">
+</head>
+<body>
+<header class="topbar">
+  <nav class="topbar-nav">
+    <button id="menuToggle" class="menu-toggle" type="button" onclick="toggleMenu()" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <button id="authBtn" class="legacy-auth" onclick="current?showProfile():showAuth()">Sign In</button>
+  </nav>
+</header>
+
+<main id="app"></main>
+<div id="scrollTopControl" class="page-scroll-control page-scroll-top" aria-label="Back to top">
+  <button type="button" onclick="scrollPageTop()" title="Back to top" aria-label="Go to top">↑</button>
+</div>
+<div id="scrollBottomControl" class="page-scroll-control page-scroll-bottom" aria-label="Scroll to bottom">
+  <button type="button" onclick="scrollPageBottom()" title="Scroll to bottom" aria-label="Go to bottom">↓</button>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <picture class="ace-logo"><img src="assets/ace-academy-logo-light.png" alt="ACE Academy logo"></picture>
+  </div>
+  <p>© 2026 ACE Academy · ACE Quiz Arena. Learn. Practice. Challenge Yourself.</p>
+</footer>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/contrib/auto-render.min.js"></script>
+<script src="app.js?v=4.3"></script>
+</body>
+</html>
